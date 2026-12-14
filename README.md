@@ -1,6 +1,6 @@
 # JDCOEM CSE (Batch 2023–2027) Study Repository
 
-Welcome to the central archive of CSE study materials for the **2023–2027 Batch**, curated by **Arya Surkar** & **Guts (Mr. Hanged Man)**.
+Welcome to the central archive of CSE study materials for the **2023–2027 Batch**, curated by **Arya Surkar** 
 
 ## 📂 Repository Structure
 
